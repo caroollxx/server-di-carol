@@ -11,7 +11,7 @@ async function askChatGPT(system_prompt, user_prompt) {
                 'Authorization': `Bearer ${process.env.OPEN_AI_KEY}`,
             },
             body: JSON.stringify({
-                model: 'gpt-4',
+                model: 'gpt-6-luna',
                 messages: [
                     { role: 'system', content: system_prompt },
                     { role: 'user', content: user_prompt }
